@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total": 36809,
-  "generated_at": "2026-11-22T12:38:40Z",
+  "total": 36979,
+  "generated_at": "2026-11-29T13:27:47Z",
   "source": "GitHub Advisory Database",
   "by_year": {
     "2017": 221,
@@ -13,14 +13,14 @@
     "2023": 3377,
     "2024": 3706,
     "2025": 3905,
-    "2026": 11294
+    "2026": 11464
   },
   "by_severity": {
-    "medium": 15891,
-    "high": 13298,
-    "critical": 4824,
-    "low": 2744,
-    "unknown": 52
+    "medium": 15955,
+    "high": 13376,
+    "critical": 4827,
+    "low": 2758,
+    "unknown": 63
   },
   "by_ecosystem": {
     "composer": 12456,
