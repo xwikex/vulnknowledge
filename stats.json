@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total": 37876,
-  "generated_at": "2026-12-05T13:25:36Z",
+  "total": 37999,
+  "generated_at": "2026-12-06T13:35:31Z",
   "source": "GitHub Advisory Database",
   "by_year": {
     "2017": 221,
@@ -13,20 +13,20 @@
     "2023": 3379,
     "2024": 3711,
     "2025": 3905,
-    "2026": 12354
+    "2026": 12477
   },
   "by_severity": {
-    "medium": 16341,
-    "high": 13733,
-    "critical": 4885,
-    "low": 2827,
-    "unknown": 90
+    "medium": 16386,
+    "high": 13753,
+    "critical": 4903,
+    "low": 2866,
+    "unknown": 91
   },
   "by_ecosystem": {
     "composer": 12456,
     "maven": 12280,
     "pip": 10898,
-    "npm": 9532,
+    "npm": 9534,
     "go": 7473,
     "nuget": 6320,
     "rust": 2398,
